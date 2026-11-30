@@ -1,0 +1,662 @@
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-01.woff2) format("woff2");
+    unicode-range:
+        U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,
+        U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-02.woff2) format("woff2");
+    unicode-range:
+        U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF,
+        U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-03.woff2) format("woff2");
+    unicode-range:
+        U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F,
+        U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-01.woff2) format("woff2");
+    unicode-range:
+        U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,
+        U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-02.woff2) format("woff2");
+    unicode-range:
+        U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF,
+        U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: Fraunces;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(../assets/fonts/fraunces-03.woff2) format("woff2");
+    unicode-range:
+        U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F,
+        U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: Fraunces Fallback;
+    src: local(Times New Roman);
+    ascent-override: 84.71%;
+    descent-override: 22.09%;
+    line-gap-override: 0%;
+    size-adjust: 115.45%;
+}
+.fraunces-font {
+    font-family:
+        Fraunces,
+        Fraunces Fallback;
+    font-style: normal;
+}
+.fraunces-variable {
+    --ad-heading: "Fraunces", "Fraunces Fallback";
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-01.woff2) format("woff2");
+    unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-02.woff2) format("woff2");
+    unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-03.woff2) format("woff2");
+    unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-04.woff2) format("woff2");
+    unicode-range:
+        U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,
+        U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-05.woff2) format("woff2");
+    unicode-range:
+        U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF,
+        U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-06.woff2) format("woff2");
+    unicode-range:
+        U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F,
+        U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-01.woff2) format("woff2");
+    unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-02.woff2) format("woff2");
+    unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-03.woff2) format("woff2");
+    unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-04.woff2) format("woff2");
+    unicode-range:
+        U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,
+        U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-05.woff2) format("woff2");
+    unicode-range:
+        U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF,
+        U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 500;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-06.woff2) format("woff2");
+    unicode-range:
+        U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F,
+        U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-01.woff2) format("woff2");
+    unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-02.woff2) format("woff2");
+    unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-03.woff2) format("woff2");
+    unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-04.woff2) format("woff2");
+    unicode-range:
+        U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,
+        U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-05.woff2) format("woff2");
+    unicode-range:
+        U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF,
+        U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: IBM Plex Sans;
+    font-style: normal;
+    font-weight: 600;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(../assets/fonts/ibm-plex-sans-06.woff2) format("woff2");
+    unicode-range:
+        U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F,
+        U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: IBM Plex Sans Fallback;
+    src: local(Arial);
+    ascent-override: 101.32%;
+    descent-override: 27.18%;
+    line-gap-override: 0%;
+    size-adjust: 101.17%;
+}
+.ibm-plex-sans-font {
+    font-family:
+        IBM Plex Sans,
+        IBM Plex Sans Fallback;
+    font-style: normal;
+}
+.ibm-plex-sans-variable {
+    --ad-body: "IBM Plex Sans", "IBM Plex Sans Fallback";
+}
+.adchecker-page {
+    --ink: #22292f;
+    --muted: #515e6d;
+    --line: #dce0e6;
+    --accent: #e50032;
+    --paper: #fdfdfd;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--ad-body, Arial), sans-serif;
+    min-height: 100vh;
+}
+.adchecker-frame {
+    border-inline: 1px solid var(--line);
+    --inset: 102px;
+    width: min(100%, 792px);
+    margin-inline: auto;
+}
+.adchecker-header {
+    z-index: 30;
+    background: var(--paper);
+    padding: 30px var(--inset);
+    border-bottom: 1px solid var(--line);
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    line-height: 20px;
+    display: flex;
+    position: sticky;
+    top: 0;
+}
+.adchecker-breadcrumb {
+    align-items: center;
+    gap: 9px;
+    display: flex;
+}
+.adchecker-breadcrumb a {
+    color: var(--muted);
+}
+.adchecker-breadcrumb a:hover {
+    text-decoration: underline;
+}
+.adchecker-progress {
+    align-items: center;
+    gap: 5px;
+    display: flex;
+}
+.adchecker-progress-track {
+    background: var(--line);
+    width: 20px;
+    height: 3px;
+    display: block;
+}
+.adchecker-progress-fill {
+    background: var(--ink);
+    height: 100%;
+    display: block;
+}
+.adchecker-page a:focus-visible,
+.adchecker-page video:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+.adchecker-section {
+    padding: 64px var(--inset);
+    border-bottom: 1px solid var(--line);
+}
+.adchecker-section h1,
+.adchecker-section h2,
+.adchecker-section h3 {
+    font-family: var(--ad-heading, Georgia), serif;
+    color: var(--ink);
+    letter-spacing: -0.018em;
+    margin: 0;
+    font-weight: 600;
+}
+.adchecker-section h1 {
+    margin-bottom: 26px;
+    font-size: 48px;
+    line-height: 1.17;
+}
+.adchecker-section h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    line-height: 1.32;
+}
+.adchecker-section h3 {
+    margin-bottom: 18px;
+    font-size: 24px;
+    line-height: 1.35;
+}
+.adchecker-section p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.667;
+}
+.adchecker-section p + p {
+    margin-top: 12px;
+}
+.adchecker-section p + h3 {
+    margin-top: 28px;
+}
+.adchecker-hero {
+    position: relative;
+}
+.adchecker-hero:before {
+    content: "";
+    border-top: 12px solid var(--accent);
+    border-right: 12px solid #0000;
+    position: absolute;
+    inset: 0 auto auto 0;
+}
+.adchecker-metadata {
+    flex-wrap: wrap;
+    gap: 14px 16px;
+    font-size: 12px;
+    line-height: 20px;
+    display: flex;
+}
+.adchecker-metadata div {
+    align-items: baseline;
+    gap: 9px;
+    display: flex;
+}
+.adchecker-metadata span {
+    color: var(--muted);
+}
+.adchecker-metadata b {
+    font-weight: 400;
+}
+.adchecker-team {
+    width: 100%;
+}
+.adchecker-video {
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    background: #dce0e6;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.adchecker-brief {
+    background: #171c22;
+    padding: 40px;
+}
+.adchecker-section .adchecker-kicker {
+    color: var(--accent);
+    margin-bottom: 28px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.adchecker-brief .adchecker-kicker {
+    color: #ff6483;
+}
+.adchecker-brief-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+    display: grid;
+}
+.adchecker-brief-grid h3 {
+    color: #f9fafb;
+    letter-spacing: 0;
+    margin-bottom: 14px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+.adchecker-brief-grid p {
+    color: #bec6d0;
+    font-size: 14px;
+    line-height: 24px;
+}
+.adchecker-diagram {
+    margin: 32px 0 0;
+}
+.adchecker-diagram picture,
+.adchecker-diagram img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.adchecker-diagram + p {
+    margin-top: 24px;
+}
+.adchecker-section .adchecker-question {
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.38;
+}
+.adchecker-section .adchecker-feature-title {
+    font-size: 24px;
+}
+.adchecker-feature-media {
+    margin-top: 32px;
+}
+.adchecker-related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    display: grid;
+}
+.adchecker-related a {
+    display: block;
+}
+.adchecker-related img {
+    aspect-ratio: 1.5;
+    object-fit: cover;
+    background: var(--line);
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.adchecker-related a > span {
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 14px;
+    display: flex;
+}
+.adchecker-related a:hover > span {
+    text-decoration: underline;
+}
+@media (max-width: 790px) {
+    .adchecker-frame {
+        --inset: clamp(32px, 10vw, 102px);
+    }
+}
+@media (max-width: 600px) {
+    .adchecker-page {
+        --paper: #fff;
+        --ink: #252a30;
+        --muted: #535c67;
+        --line: #dfe3e8;
+    }
+    .adchecker-frame {
+        --inset: 25px;
+        width: calc(100% - 62px);
+        max-width: 328px;
+    }
+    .adchecker-header {
+        gap: 8px;
+        height: 60px;
+        padding-block: 0;
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .adchecker-breadcrumb {
+        white-space: nowrap;
+        gap: 8px;
+    }
+    .adchecker-progress {
+        flex-shrink: 0;
+        gap: 8px;
+    }
+    .adchecker-progress-track {
+        width: 20px;
+        height: 4px;
+    }
+    .adchecker-section {
+        padding-block: 40px;
+    }
+    .adchecker-hero:before {
+        left: 1px;
+    }
+    .adchecker-section h1 {
+        letter-spacing: 0;
+        margin-bottom: 24px;
+        font-size: 32px;
+        line-height: 40px;
+    }
+    .adchecker-section h2 {
+        letter-spacing: 0;
+        margin-bottom: 16px;
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .adchecker-section h3,
+    .adchecker-section .adchecker-feature-title {
+        letter-spacing: 0;
+        margin-bottom: 16px;
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .adchecker-section p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .adchecker-section p + p {
+        margin-top: 12px;
+    }
+    .adchecker-section p + h3 {
+        margin-top: 20px;
+    }
+    .adchecker-section h2:has(+ h3) {
+        margin-bottom: 24px;
+    }
+    .adchecker-metadata {
+        flex-direction: column;
+        gap: 8px;
+        font-size: 12px;
+        line-height: 26px;
+    }
+    .adchecker-metadata div {
+        display: block;
+    }
+    .adchecker-metadata b {
+        margin-inline: 7px;
+    }
+    .adchecker-section:has(> .adchecker-brief) {
+        padding: 0;
+    }
+    .adchecker-brief {
+        margin: 0;
+        padding: 40px 24px;
+    }
+    .adchecker-section .adchecker-kicker {
+        margin-bottom: 16px;
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .adchecker-brief .adchecker-kicker {
+        margin-bottom: 28px;
+    }
+    .adchecker-brief-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .adchecker-brief-grid h3 {
+        margin-bottom: 16px;
+        font-size: 18px;
+        line-height: 26px;
+    }
+    .adchecker-brief-grid p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    .adchecker-diagram {
+        margin-top: 20px;
+    }
+    .adchecker-diagram + p {
+        margin-top: 8px;
+    }
+    .adchecker-section .adchecker-question {
+        line-height: 34px;
+    }
+    .adchecker-feature-media {
+        margin-top: 24px;
+    }
+    .adchecker-video {
+        aspect-ratio: auto;
+        object-fit: contain;
+        background: 0 0;
+        width: 100%;
+        height: auto;
+    }
+    .adchecker-related {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .adchecker-related img {
+        aspect-ratio: 276/140;
+    }
+}
+@media (max-width: 389px) {
+    .adchecker-frame {
+        --inset: 20px;
+        width: calc(100% - 32px);
+    }
+    .adchecker-progress {
+        gap: 5px;
+    }
+    .adchecker-progress-track {
+        width: 14px;
+    }
+    .adchecker-header {
+        font-size: 11px;
+    }
+    .adchecker-breadcrumb {
+        gap: 5px;
+    }
+}
+
+
+/* Product brief heading: preserve existing label style */
+.adchecker-brief h2.adchecker-kicker {
+    font-family: inherit;
+    letter-spacing: normal;
+}

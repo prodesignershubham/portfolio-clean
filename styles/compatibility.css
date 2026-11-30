@@ -1,0 +1,15 @@
+@layer properties {
+    @supports (((-webkit-hyphens: none)) and (not (margin-trim: inline))) or
+        ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
+        *,
+        :before,
+        :after,
+        ::backdrop {
+            --border-style: solid;
+            --local-font-weight: initial;
+            --local-line-height: initial;
+            --local-letter-spacing: initial;
+            --transition-duration: initial;
+        }
+    }
+}
